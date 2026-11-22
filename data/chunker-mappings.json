@@ -2,7 +2,7 @@
   "_meta": {
     "source": "HiveGamesOSS/Chunker",
     "file": "BedrockBlockIdentifierResolver.java",
-    "generated": "2026-11-15T00:03:35.674Z",
+    "generated": "2026-11-22T00:03:30.542Z",
     "description": "Bedrock → Java block name mappings extracted from Chunker source"
   },
   "names": {
@@ -148,6 +148,11 @@
     "minecraft:green_concrete_double_slab": "minecraft:green_concrete_slab",
     "minecraft:red_concrete_double_slab": "minecraft:red_concrete_slab",
     "minecraft:black_concrete_double_slab": "minecraft:black_concrete_slab",
+    "minecraft:packed_ice_brick_double_slab": "minecraft:packed_ice_brick_slab",
+    "minecraft:snow_brick_double_slab": "minecraft:snow_brick_slab",
+    "minecraft:calcite_double_slab": "minecraft:calcite_slab",
+    "minecraft:polished_calcite_double_slab": "minecraft:polished_calcite_slab",
+    "minecraft:polished_calcite_brick_double_slab": "minecraft:polished_calcite_brick_slab",
     "minecraft:pumpkin_stem": "minecraft:attached_pumpkin_stem",
     "minecraft:melon_stem": "minecraft:attached_melon_stem",
     "minecraft:golden_rail": "minecraft:powered_rail",
