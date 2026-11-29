@@ -2,7 +2,7 @@
   "_meta": {
     "source": "HiveGamesOSS/Chunker",
     "file": "BedrockBlockIdentifierResolver.java",
-    "generated": "2026-11-22T00:03:30.542Z",
+    "generated": "2026-11-29T00:03:33.994Z",
     "description": "Bedrock → Java block name mappings extracted from Chunker source"
   },
   "names": {
